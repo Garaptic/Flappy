@@ -24,4 +24,9 @@ public class PipeDestruction : MonoBehaviour
             Destroy(gameObject);
         }
     }
+
+    void Update()
+    {
+        
+    }
 }
